@@ -2,6 +2,11 @@
 
 A hands-on journey through building modern LLM applications, autonomous agents, and production AI systems.
 
+# LangChain Basics
+
+Practice notebooks covering core LangChain features across OpenAI, Gemini, and Groq—model setup, chat history and message types, tool calling, structured outputs, middleware, and guardrails.
+
+
 ---
 
 ## Topics
